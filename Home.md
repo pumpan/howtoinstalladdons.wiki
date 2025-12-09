@@ -14,9 +14,6 @@ C:\Games\World of Warcraft
 C:\Program Files (x86)\World of Warcraft
 D:\WoW\
 
-scss
-Copy code
-
 Inside it, you should see:
 
 Interface/
@@ -24,8 +21,7 @@ WDB/
 WTF/
 Data/
 
-yaml
-Copy code
+
 
 ---
 
@@ -35,8 +31,7 @@ Navigate to:
 
 World of Warcraft\Interface\AddOns
 
-yaml
-Copy code
+
 
 If the `AddOns` folder does not exist, create it manually:
 
@@ -65,21 +60,17 @@ Unzip the addon and ensure the folder structure looks like this:
 
 World of Warcraft\Interface\AddOns\AddonName\AddonName.toc
 
-shell
-Copy code
+
 
 ### ✔️ Correct Structure
 AddOns\Questie\Questie.toc
 
-shell
-Copy code
 
 ### ❌ Incorrect Structure
 AddOns\Questie_v2.3\Questie\Questie.toc
 AddOns\Questie-master\Questie\Questie.toc
 
-yaml
-Copy code
+
 
 **Important:**  
 The folder that contains the `.toc` file must be placed **directly** inside `AddOns`.
@@ -122,10 +113,7 @@ If the addon doesn’t load:
 - Ensure the `.toc` file includes the correct interface line:
 
 Interface: 11200
-yaml
-Copy code
 
-Add or edit it if needed.
 
 ---
 
@@ -155,8 +143,6 @@ World of Warcraft/
 └── Questie/
 └── Questie.toc
 
-yaml
-Copy code
 
 ---
 
