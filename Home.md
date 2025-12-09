@@ -1,0 +1,166 @@
+Welcome to the howtoinstalladdons wiki!
+
+# How to Install AddOns in World of Warcraft 1.12.1 (Vanilla)
+
+This guide explains how to correctly install addons for WoW patch **1.12.1**, commonly used on private Vanilla servers.
+
+---
+
+## 📁 1. Locate Your WoW Installation Folder
+
+Find the folder where your 1.12.1 client is installed. Examples:
+
+C:\Games\World of Warcraft
+C:\Program Files (x86)\World of Warcraft
+D:\WoW\
+
+scss
+Copy code
+
+Inside it, you should see:
+
+Interface/
+WDB/
+WTF/
+Data/
+
+yaml
+Copy code
+
+---
+
+## 📂 2. Open the AddOns Folder
+
+Navigate to:
+
+World of Warcraft\Interface\AddOns
+
+yaml
+Copy code
+
+If the `AddOns` folder does not exist, create it manually:
+
+- Inside `Interface/`, create a folder named **AddOns**
+- The name must be exactly: `AddOns` (capital A, capital O)
+
+---
+
+## 📦 3. Download AddOns for WoW 1.12.1
+
+Only addons built for **Vanilla (patch 1.12)** will work.
+
+You can find them on:
+- Legacy addon archives
+- Old CurseForge mirrors
+- GitHub repositories for Vanilla UI mods
+- Private server forums (Light's Hope, Kronos, TurtleWoW, etc.)
+
+Addons usually come as `.zip` files.
+
+---
+
+## 📤 4. Extract the AddOn Correctly
+
+Unzip the addon and ensure the folder structure looks like this:
+
+World of Warcraft\Interface\AddOns\AddonName\AddonName.toc
+
+shell
+Copy code
+
+### ✔️ Correct Structure
+AddOns\Questie\Questie.toc
+
+shell
+Copy code
+
+### ❌ Incorrect Structure
+AddOns\Questie_v2.3\Questie\Questie.toc
+AddOns\Questie-master\Questie\Questie.toc
+
+yaml
+Copy code
+
+**Important:**  
+The folder that contains the `.toc` file must be placed **directly** inside `AddOns`.
+
+---
+
+## ▶️ 5. Launch the Game
+
+Start WoW normally, then go to:
+
+**Character Select → AddOns (button in the bottom-left)**
+
+If the AddOns button is missing:
+
+- Wrong folder location  
+- Wrong folder naming  
+- Wrong addon version  
+- Addon folder nested incorrectly  
+
+---
+
+## ⚙️ 6. Enable “Load out of date AddOns”
+
+Most 1.12.1 addons are technically “out of date.”  
+Enable this:
+
+1. Open the AddOns menu
+2. Check **Load out of date AddOns**
+
+Otherwise many addons will appear disabled.
+
+---
+
+## 🔄 7. Enter the Game
+
+If the addon doesn’t load:
+
+- Type `/reloadui`
+- Check for errors in the `.toc` file path
+- Ensure the `.toc` file includes the correct interface line:
+
+Interface: 11200
+yaml
+Copy code
+
+Add or edit it if needed.
+
+---
+
+## 🧪 Troubleshooting Checklist
+
+| Problem | Cause | Fix |
+|--------|-------|------|
+| AddOns button not showing | Wrong folder structure | Fix folder nesting |
+| Addon enabled but not working | Wrong WoW version | Use 1.12 addon |
+| “Out of date” warning | Normal | Enable "Load out of date AddOns" |
+| Addon errors on login | Missing libs | Ensure the addon includes required libraries |
+| UI won’t reload | Corrupt SavedVariables | Delete addon file in WTF/Account/.../SavedVariables |
+
+---
+
+## 📌 Example AddOn Folder Structure (Working)
+
+World of Warcraft/
+└── Interface/
+└── AddOns/
+├── Cartographer/
+│ ├── Cartographer.toc
+│ ├── libs/
+│ └── modules/
+├── KTM/
+│ └── KTM.toc
+└── Questie/
+└── Questie.toc
+
+yaml
+Copy code
+
+---
+
+## ✔️ Done!
+
+You're now ready to install and manage addons in WoW 1.12.1.
+
