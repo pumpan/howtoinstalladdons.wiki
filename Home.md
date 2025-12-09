@@ -63,12 +63,12 @@ World of Warcraft\Interface\AddOns\AddonName\AddonName.toc
 
 
 ### ✔️ Correct Structure
-AddOns\Questie\Questie.toc
+AddOns\FillRaidBots\FillRaidBots.toc
 
 
 ### ❌ Incorrect Structure
-AddOns\Questie_v2.3\Questie\Questie.toc
-AddOns\Questie-master\Questie\Questie.toc
+AddOns\FillRaidBots_v2.3\FillRaidBots\FillRaidBots.toc
+AddOns\FillRaidBots-master\FillRaidBots\FillRaidBots.toc
 
 
 
@@ -94,7 +94,7 @@ If the AddOns button is missing:
 
 ## ⚙️ 6. Enable “Load out of date AddOns”
 
-Most 1.12.1 addons are technically “out of date.”  
+Some 1.12.1 addons are technically “out of date.”  
 Enable this:
 
 1. Open the AddOns menu
@@ -134,14 +134,20 @@ Interface: 11200
 World of Warcraft/
 └── Interface/
 └── AddOns/
-├── Cartographer/
-│ ├── Cartographer.toc
+├── FillRaidBots/
+│ ├── FillRaidbots.lua
+│ ├── FillRaidBots.toc
+│ ├── FillRaidBots.xml
 │ ├── libs/
-│ └── modules/
-├── KTM/
-│ └── KTM.toc
-└── Questie/
-└── Questie.toc
+ modules/
+├── PCPRemake/
+│ ├── PCPRemake.lua
+│ ├── PCPRemake.xml
+│ └── PCPRemake.toc
+└── LootSense/
+│ ├── LootSense.lua
+│ ├── LootSense.xml
+│ └── LootSense.toc
 
 
 ---
