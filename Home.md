@@ -32,8 +32,6 @@ Ensure the extracted folder follows this structure:
 Correct Structure
 AddOns/FillRaidBots/FillRaidBots.toc
 Incorrect Structure
-![Skärmbild 2025-12-10 015655](https://github.com/user-attachments/assets/615c78ad-7d31-4d75-8f10-fa48f5c7d0a8)
-![Skärmbild 2025-12-10 015509](https://github.com/user-attachments/assets/21274b0f-b574-434d-aae9-5f5a368e83c2)
 ![Skärmbild 2025-12-10 014912](https://github.com/user-attachments/assets/b69caf3e-0e2f-429a-a703-6b6b9a912465)
 AddOns/FillRaidBots_v2.3/FillRaidBots/FillRaidBots.toc
 AddOns/FillRaidBots-master/FillRaidBots/FillRaidBots.toc
@@ -41,50 +39,49 @@ The addon folder containing the .lua , .xml , and .toc files must be placed dire
 ## 5. Launch the Game
 Open WoW and go to:
 Character Select → AddOns
+![Skärmbild 2025-12-10 015509](https://github.com/user-attachments/assets/21274b0f-b574-434d-aae9-5f5a368e83c2)
 If no AddOns button appears, this typically indicates: - Incorrect folder placement - Wrong addon version -
 Incorrect folder naming - Nesting the addon too deeply
 2
 ## 6. Enable "Load out of date AddOns"
 Some addons may show as out-of-date. Enable the option:
 AddOns Menu → Load out of date AddOns
+![Skärmbild 2025-12-10 015655](https://github.com/user-attachments/assets/615c78ad-7d31-4d75-8f10-fa48f5c7d0a8)
 This allows older Classic addons to function properly.
 ## 7. Reload and Verify In‑Game
 If the addon does not load: - Run /reloadui - Ensure the addon folder name is correct - Verify the .toc
 file contains:
 Interface: 11402
-## 8. Troubleshooting
-Problem Cause Solution
-AddOns button
-missing
-Incorrect folder
-structure
-Fix nesting so addon folder is directly inside
-AddOns
-Addon not working Unsupported version Use a 1.14.2 addon
-"Out of date" warning Normal behavior Enable "Load out of date AddOns"
-Errors on login Missing libraries Ensure required libs are included
-UI will not reload Corrupted
-SavedVariables Delete the addon's SavedVariables entries
-## 9. Example Working Directory Tree
-<WoW Root>/
+## 🧪 Troubleshooting Checklist
+
+| Problem | Cause | Fix |
+|--------|-------|------|
+| AddOns button not showing | Wrong folder structure | Fix folder nesting |
+| Addon enabled but not working | Wrong WoW version | Use 1.12 addon |
+| “Out of date” warning | Normal | Enable "Load out of date AddOns" |
+| Addon errors on login | Missing libs | Ensure the addon includes required libraries |
+| UI won’t reload | Corrupt SavedVariables | Delete addon file in WTF/Account/.../SavedVariables |
+
+---
+
+## 📌 Example AddOn Folder Structure (Working)
+```
+World of Warcraft/
 └── Interface/
- └── AddOns/
- ├── FillRaidBots/
- │ ├── FillRaidBots.lua
- │ ├── FillRaidBots.xml
- │ ├── FillRaidBots.toc
-3
- │ ├── fonts/
- │ └── img/
- ├── PCP/
- │ ├── PCP.lua
- │ ├── PCP.xml
- │ └── PCP.toc
- └── LootSense/
- ├── LootSense.lua
- ├── LootSense.xml
- └── LootSense.toc
-## 10. Completion
-Your WoW Classic Era 1.14.2 installation is now ready to use addons. This document is fully formatted for
-GitHub and suitable for inclusion in a README.md .
-4
+└──── AddOns/
+└──────── FillRaidBots/
+│ ├────── FillRaidbots.lua
+│ ├────── FillRaidBots.toc
+│ ├────── FillRaidBots.xml
+│ ├────── fonts/
+│ ├────── img/
+
+└──────── PCP/
+│ ├──────── PCP.lua
+│ ├──────── PCP.xml
+│ └──────── PCP.toc
+
+└──────── LootSense/
+│ ├──────── LootSense.lua
+│ ├──────── LootSense.xml
+│ └──────── LootSense.toc```
