@@ -9,18 +9,18 @@ This guide explains how to correctly install addons for WoW patch **1.12.1**, co
 ## 📁 1. Locate Your WoW Installation Folder
 
 Find the folder where your 1.12.1 client is installed. Examples:
-
+```
 C:\Games\World of Warcraft
 C:\Program Files (x86)\World of Warcraft
 D:\WoW\
-
+```
 Inside it, you should see:
-
+```
 Interface/
 WDB/
 WTF/
 Data/
-
+```
 
 
 ---
@@ -28,9 +28,9 @@ Data/
 ## 📂 2. Open the AddOns Folder
 
 Navigate to:
-
+```
 World of Warcraft\Interface\AddOns
-
+```
 
 
 If the `AddOns` folder does not exist, create it manually:
@@ -59,18 +59,20 @@ Addons usually come as `.zip` files.
 Unzip the addon and ensure the folder structure looks like this:
 ![Skärmbild 2025-12-10 014912](https://github.com/user-attachments/assets/b69caf3e-0e2f-429a-a703-6b6b9a912465)
 
-World of Warcraft\Interface\AddOns\AddonName\AddonName.toc
+```World of Warcraft\Interface\AddOns\AddonName\AddonName.toc```
 
 
 
 ### ✔️ Correct Structure
+```
 AddOns\FillRaidBots\FillRaidBots.toc
-
+```
 
 ### ❌ Incorrect Structure
+```
 AddOns\FillRaidBots_v2.3\FillRaidBots\FillRaidBots.toc
 AddOns\FillRaidBots-master\FillRaidBots\FillRaidBots.toc
-
+```
 
 
 **Important:**  
