@@ -74,7 +74,7 @@ AddOns\FillRaidBots-master\FillRaidBots\FillRaidBots.toc
 
 
 **Important:**  
-The folder that contains the `.toc` file must be placed **directly** inside `AddOns`.
+The folder that contains all the files must be placed **directly** inside `AddOns`.
 
 ---
 
@@ -83,6 +83,7 @@ The folder that contains the `.toc` file must be placed **directly** inside `Add
 Start WoW normally, then go to:
 
 **Character Select → AddOns (button in the bottom-left)**
+![Skärmbild 2025-12-10 015509](https://github.com/user-attachments/assets/21274b0f-b574-434d-aae9-5f5a368e83c2)
 
 If the AddOns button is missing:
 
@@ -102,7 +103,7 @@ Enable this:
 2. Check **Load out of date AddOns**
 
 Otherwise many addons will appear disabled.
-
+![Skärmbild 2025-12-10 015655](https://github.com/user-attachments/assets/615c78ad-7d31-4d75-8f10-fa48f5c7d0a8)
 ---
 
 ## 🔄 7. Enter the Game
