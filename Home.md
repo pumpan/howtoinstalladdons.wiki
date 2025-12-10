@@ -57,6 +57,7 @@ Addons usually come as `.zip` files.
 ## 📤 4. Extract the AddOn Correctly
 
 Unzip the addon and ensure the folder structure looks like this:
+![Skärmbild 2025-12-10 014912](https://github.com/user-attachments/assets/b69caf3e-0e2f-429a-a703-6b6b9a912465)
 
 World of Warcraft\Interface\AddOns\AddonName\AddonName.toc
 
