@@ -50,6 +50,7 @@ Data/
 <p>Unzip the addon and ensure the folder structure looks like this:</p>
 <pre><code>\SoloCraft 1.14 - Full\_classic_era_\Interface\AddOns\AddonName\AddonName.toc
 </code></pre>
+
 <h3>✔️ Correct Structure</h3>
 <pre><code>AddOns\FillRaidBots\FillRaidBots.toc
 </code></pre>
@@ -63,6 +64,8 @@ The folder that contains all the files must be placed <strong>directly</strong> 
 <h2>▶️ 5. Launch the Game</h2>
 <p>Start WoW normally, then go to:</p>
 <p><strong>Character Select → AddOns (button in the bottom-left)</strong></p>
+![Skärmbild 2025-12-10 015509](https://github.com/user-attachments/assets/f100839a-aca4-48c7-a6cc-b2411952b654)
+
 <p>If the AddOns button is missing:</p>
 <ul>
 <li>
@@ -91,10 +94,12 @@ Enable this:</p>
 </li>
 </ol>
 <p>Otherwise many addons will appear disabled.</p>
+![Skärmbild 2025-12-10 015655](https://github.com/user-attachments/assets/190a6033-4594-4c5f-aec7-49cd2c0a4c11)
 <hr>
 <h2>🔄 7. Enter the Game</h2>
 <p>If the addon doesn’t load:</p>
 <ul>
+
 <li>
 <p>Type <code>/reloadui</code></p>
 </li>
