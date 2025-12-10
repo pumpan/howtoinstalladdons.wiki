@@ -1,22 +1,25 @@
 Installing AddOns in WoW Classic Era (1.14.2)
 Overview
-This document provides a complete, GitHub‑ready guide for installing and managing addons in World of
-Warcraft Classic Era (1.14.2). All formatting, headings, code blocks, and structures follow GitHub
-Markdown standards.
+
 ## 1. Locate Your WoW Installation Folder
 Locate your Classic Era (1.14.2) installation directory.
+
 Examples:
+```
 C:\Games\World of Warcraft
 H:\SoloCraft 1.14 - Full\_classic_era_
 D:\WoW
+```
 Inside this folder you should see:
+```
 Interface/
 WDB/
 WTF/
 Data/
+```
 ## 2. Open or Create the AddOns Folder
 Navigate to:
-<Your WoW Folder>/Interface/AddOns
+```<Your WoW Folder>/Interface/AddOns```
 If the folder does not exist, create it as:
 AddOns
 Capitalization must be exact.
@@ -28,15 +31,17 @@ hosting Classic addons - Private server addon forums
 Most addons are delivered as .zip files.
 ## 4. Extract the AddOn Correctly
 Ensure the extracted folder follows this structure:
-<Your WoW Folder>/Interface/AddOns/AddonName/AddonName.toc
+```<Your WoW Folder>/Interface/AddOns/AddonName/AddonName.toc```
 
 ![Skärmbild 2025-12-10 014912](https://github.com/user-attachments/assets/b69caf3e-0e2f-429a-a703-6b6b9a912465)
 
 Correct Structure
+```
 AddOns/FillRaidBots/FillRaidBots.toc
 Incorrect Structure
 AddOns/FillRaidBots_v2.3/FillRaidBots/FillRaidBots.toc
 AddOns/FillRaidBots-master/FillRaidBots/FillRaidBots.toc
+```
 The addon folder containing the .lua , .xml , and .toc files must be placed directly inside AddOns/ .
 ## 5. Launch the Game
 Open WoW and go to:
