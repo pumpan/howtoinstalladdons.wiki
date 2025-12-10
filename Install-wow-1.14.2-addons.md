@@ -50,7 +50,7 @@ Data/
 <p>Unzip the addon and ensure the folder structure looks like this:</p>
 <pre><code>\SoloCraft 1.14 - Full\_classic_era_\Interface\AddOns\AddonName\AddonName.toc
 </code></pre>
-
+![Skärmbild 2025-12-10 030149](https://github.com/user-attachments/assets/be3cdec0-1979-4518-a936-6439a543b204)
 <h3>✔️ Correct Structure</h3>
 <pre><code>AddOns\FillRaidBots\FillRaidBots.toc
 </code></pre>
@@ -82,6 +82,8 @@ The folder that contains all the files must be placed <strong>directly</strong> 
 </li>
 </ul>
 <hr>
+
+
 <h2>⚙️ 6. Enable “Load out of date AddOns”</h2>
 <p>Some 1.14.2 addons may appear “out of date.”<br>
 Enable this:</p>
