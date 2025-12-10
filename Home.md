@@ -130,7 +130,7 @@ Interface: 11200
 ---
 
 ## 📌 Example AddOn Folder Structure (Working)
-
+```
 World of Warcraft/
 └── Interface/
 └── AddOns/
@@ -147,7 +147,7 @@ World of Warcraft/
 └── LootSense/
 │ ├── LootSense.lua
 │ ├── LootSense.xml
-│ └── LootSense.toc
+│ └── LootSense.toc```
 
 
 ---
