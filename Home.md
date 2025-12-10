@@ -1,164 +1,90 @@
-Welcome to the howtoinstalladdons wiki!
-
-# How to Install AddOns in World of Warcraft 1.12.1 (Vanilla)
-
-This guide explains how to correctly install addons for WoW patch **1.12.1**, commonly used on private Vanilla servers.
-
----
-
-## 📁 1. Locate Your WoW Installation Folder
-
-Find the folder where your 1.12.1 client is installed. Examples:
-```
+Installing AddOns in WoW Classic Era (1.14.2)
+Overview
+This document provides a complete, GitHub‑ready guide for installing and managing addons in World of
+Warcraft Classic Era (1.14.2). All formatting, headings, code blocks, and structures follow GitHub
+Markdown standards.
+## 1. Locate Your WoW Installation Folder
+Locate your Classic Era (1.14.2) installation directory.
+Examples:
 C:\Games\World of Warcraft
-C:\Program Files (x86)\World of Warcraft
-D:\WoW\
-```
-Inside it, you should see:
-```
+H:\SoloCraft 1.14 - Full\_classic_era_
+D:\WoW
+Inside this folder you should see:
 Interface/
 WDB/
 WTF/
 Data/
-```
-
-
----
-
-## 📂 2. Open the AddOns Folder
-
+## 2. Open or Create the AddOns Folder
 Navigate to:
-```
-World of Warcraft\Interface\AddOns
-```
-
-
-If the `AddOns` folder does not exist, create it manually:
-
-- Inside `Interface/`, create a folder named **AddOns**
-- The name must be exactly: `AddOns` (capital A, capital O)
-
----
-
-## 📦 3. Download AddOns for WoW 1.12.1
-
-Only addons built for **Vanilla (patch 1.12)** will work.
-
-You can find them on:
-- Legacy addon archives
-- Old CurseForge mirrors
-- GitHub repositories for Vanilla UI mods
-- Private server forums (Light's Hope, Kronos, TurtleWoW, etc.)
-
-Addons usually come as `.zip` files.
-
----
-
-## 📤 4. Extract the AddOn Correctly
-
-Unzip the addon and ensure the folder structure looks like this:
-![Skärmbild 2025-12-10 014912](https://github.com/user-attachments/assets/b69caf3e-0e2f-429a-a703-6b6b9a912465)
-
-```World of Warcraft\Interface\AddOns\AddonName\AddonName.toc```
-
-
-
-### ✔️ Correct Structure
-```
-AddOns\FillRaidBots\FillRaidBots.toc
-```
-
-### ❌ Incorrect Structure
-```
-AddOns\FillRaidBots_v2.3\FillRaidBots\FillRaidBots.toc
-AddOns\FillRaidBots-master\FillRaidBots\FillRaidBots.toc
-```
-
-
-**Important:**  
-The folder that contains all the files must be placed **directly** inside `AddOns`.
-
----
-
-## ▶️ 5. Launch the Game
-
-Start WoW normally, then go to:
-
-**Character Select → AddOns (button in the bottom-left)**
-![Skärmbild 2025-12-10 015509](https://github.com/user-attachments/assets/21274b0f-b574-434d-aae9-5f5a368e83c2)
-
-If the AddOns button is missing:
-
-- Wrong folder location  
-- Wrong folder naming  
-- Wrong addon version  
-- Addon folder nested incorrectly  
-
----
-
-## ⚙️ 6. Enable “Load out of date AddOns”
-
-Some 1.12.1 addons are technically “out of date.”  
-Enable this:
-
-1. Open the AddOns menu
-2. Check **Load out of date AddOns**
-
-Otherwise many addons will appear disabled.
+<Your WoW Folder>/Interface/AddOns
+If the folder does not exist, create it as:
+AddOns
+Capitalization must be exact.
+1
+## 3. Download AddOns for 1.14.2
+Only addons built for Classic Era 1.14.2 are supported.
+Common sources: - Classic addon archives - CurseForge mirrors (older versions) - GitHub repositories
+hosting Classic addons - Private server addon forums
+Most addons are delivered as .zip files.
+## 4. Extract the AddOn Correctly
+Ensure the extracted folder follows this structure:
+<Your WoW Folder>/Interface/AddOns/AddonName/AddonName.toc
+Correct Structure
+AddOns/FillRaidBots/FillRaidBots.toc
+Incorrect Structure
 ![Skärmbild 2025-12-10 015655](https://github.com/user-attachments/assets/615c78ad-7d31-4d75-8f10-fa48f5c7d0a8)
----
-
-## 🔄 7. Enter the Game
-
-If the addon doesn’t load:
-
-- Type `/reloadui`
-- Check for errors in the `.toc` file path
-- Ensure the `.toc` file includes the correct interface line:
-
-Interface: 11200
-
-
----
-
-## 🧪 Troubleshooting Checklist
-
-| Problem | Cause | Fix |
-|--------|-------|------|
-| AddOns button not showing | Wrong folder structure | Fix folder nesting |
-| Addon enabled but not working | Wrong WoW version | Use 1.12 addon |
-| “Out of date” warning | Normal | Enable "Load out of date AddOns" |
-| Addon errors on login | Missing libs | Ensure the addon includes required libraries |
-| UI won’t reload | Corrupt SavedVariables | Delete addon file in WTF/Account/.../SavedVariables |
-
----
-
-## 📌 Example AddOn Folder Structure (Working)
-```
-World of Warcraft/
+![Skärmbild 2025-12-10 015509](https://github.com/user-attachments/assets/21274b0f-b574-434d-aae9-5f5a368e83c2)
+![Skärmbild 2025-12-10 014912](https://github.com/user-attachments/assets/b69caf3e-0e2f-429a-a703-6b6b9a912465)
+AddOns/FillRaidBots_v2.3/FillRaidBots/FillRaidBots.toc
+AddOns/FillRaidBots-master/FillRaidBots/FillRaidBots.toc
+The addon folder containing the .lua , .xml , and .toc files must be placed directly inside AddOns/ .
+## 5. Launch the Game
+Open WoW and go to:
+Character Select → AddOns
+If no AddOns button appears, this typically indicates: - Incorrect folder placement - Wrong addon version -
+Incorrect folder naming - Nesting the addon too deeply
+2
+## 6. Enable "Load out of date AddOns"
+Some addons may show as out-of-date. Enable the option:
+AddOns Menu → Load out of date AddOns
+This allows older Classic addons to function properly.
+## 7. Reload and Verify In‑Game
+If the addon does not load: - Run /reloadui - Ensure the addon folder name is correct - Verify the .toc
+file contains:
+Interface: 11402
+## 8. Troubleshooting
+Problem Cause Solution
+AddOns button
+missing
+Incorrect folder
+structure
+Fix nesting so addon folder is directly inside
+AddOns
+Addon not working Unsupported version Use a 1.14.2 addon
+"Out of date" warning Normal behavior Enable "Load out of date AddOns"
+Errors on login Missing libraries Ensure required libs are included
+UI will not reload Corrupted
+SavedVariables Delete the addon's SavedVariables entries
+## 9. Example Working Directory Tree
+<WoW Root>/
 └── Interface/
-└──── AddOns/
-└──────── FillRaidBots/
-│ ├────── FillRaidbots.lua
-│ ├────── FillRaidBots.toc
-│ ├────── FillRaidBots.xml
-│ ├────── fonts/
-│ ├────── img/
-
-└──────── PCP/
-│ ├──────── PCP.lua
-│ ├──────── PCP.xml
-│ └──────── PCP.toc
-
-└──────── LootSense/
-│ ├──────── LootSense.lua
-│ ├──────── LootSense.xml
-│ └──────── LootSense.toc```
-
-
----
-
-## ✔️ Done!
-
-You're now ready to install and manage addons in WoW 1.12.1.
-
+ └── AddOns/
+ ├── FillRaidBots/
+ │ ├── FillRaidBots.lua
+ │ ├── FillRaidBots.xml
+ │ ├── FillRaidBots.toc
+3
+ │ ├── fonts/
+ │ └── img/
+ ├── PCP/
+ │ ├── PCP.lua
+ │ ├── PCP.xml
+ │ └── PCP.toc
+ └── LootSense/
+ ├── LootSense.lua
+ ├── LootSense.xml
+ └── LootSense.toc
+## 10. Completion
+Your WoW Classic Era 1.14.2 installation is now ready to use addons. This document is fully formatted for
+GitHub and suitable for inclusion in a README.md .
+4
