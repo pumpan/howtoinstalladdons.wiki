@@ -64,7 +64,10 @@ AddOns Menu → Load out of date AddOns
 This allows older Classic addons to function properly.
 
 ## 7. Reload and Verify In‑Game
-If the addon does not load: - Run /reloadui - Ensure the addon folder name is correct - Verify the .toc
+If the addon does not load: 
+- Run /reloadui 
+- Ensure the addon folder name is correct 
+- Verify the .toc
 file contains:
 ```Interface: 11402```
 
