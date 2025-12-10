@@ -133,21 +133,23 @@ Interface: 11200
 ```
 World of Warcraft/
 └── Interface/
-└── AddOns/
-├── FillRaidBots/
-│ ├── FillRaidbots.lua
-│ ├── FillRaidBots.toc
-│ ├── FillRaidBots.xml
-│ ├── libs/
- modules/
-├── PCPRemake/
-│ ├── PCPRemake.lua
-│ ├── PCPRemake.xml
-│ └── PCPRemake.toc
-└── LootSense/
-│ ├── LootSense.lua
-│ ├── LootSense.xml
-│ └── LootSense.toc```
+└──── AddOns/
+└──────── FillRaidBots/
+│ ├────── FillRaidbots.lua
+│ ├────── FillRaidBots.toc
+│ ├────── FillRaidBots.xml
+│ ├────── fonts/
+│ ├────── img/
+
+└──────── PCP/
+│ ├──────── PCP.lua
+│ ├──────── PCP.xml
+│ └──────── PCP.toc
+
+└──────── LootSense/
+│ ├──────── LootSense.lua
+│ ├──────── LootSense.xml
+│ └──────── LootSense.toc```
 
 
 ---
