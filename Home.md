@@ -1,3 +1,9 @@
+# Welcome to the AddOn Installation Wiki
 
-## 1. This wiki will help you install wow 1.12.1 or 1.14.2 addons.
-Use the navigation on the right side of this page and chose 1.12.1 or 1.14.2
+This wiki contains guides for installing World of Warcraft addons for different client versions.
+
+## 📚 Guides
+- [Install WoW 1.14.2 AddOns](Install-wow-1.14.2-addons)
+- [Install WoW 1.12.1 AddOns](Install-wow-1.12.1-addons)
+
+More guides will be added over time.
