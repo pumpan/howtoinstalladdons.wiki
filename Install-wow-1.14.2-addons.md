@@ -41,11 +41,15 @@ Capitalization must be exact.
 ## 📦 3. Download AddOns for 1.14.2
 Only addons built for Classic Era 1.14.2 are supported.
 Common sources: 
-- Classic addon archives 
-- CurseForge mirrors (older versions) 
+- My own 
+https://github.com/pumpan
+- Classic addon archives
+- Legacy addon archives
+https://legacy-wow.com/classic-addons/ 
+- CurseForge mirrors (older versions)
+https://www.curseforge.com/wow
 - GitHub repositories
-hosting Classic addons 
-- Private server addon forums
+
 Most addons are delivered as .zip files.
 
 ## 📤 4. Extract the AddOn Correctly
@@ -120,3 +124,7 @@ file contains:
 │ ├──────── LootSense.lua
 │ ├──────── LootSense.xml
 │ └──────── LootSense.toc```
+
+
+## Still having problems?
+Give the [automated AddonsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
