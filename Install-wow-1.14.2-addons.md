@@ -125,6 +125,6 @@ file contains:
 │ ├──────── LootSense.xml
 │ └──────── LootSense.toc```
 
-
 ## Still having problems?
-Give the [automated AddonsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
+Give the [automated AddOnsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
+
