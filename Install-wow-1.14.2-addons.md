@@ -10,6 +10,7 @@
 - [▶️ 5. Launch the Game](#️-5-launch-the-game)
 - [⚙️ 6. Enable “Load out of date AddOns”](#-6-enable-load-out-of-date-addons)
 - [🔄 7. Enter the Game](#-7-enter-the-game)
+- [Still having problems?](#still-having-problems)
 - [🧪 Troubleshooting Checklist](#-troubleshooting-checklist)
 - [📌 Example AddOn Folder Structure (Working)](#-example-addon-folder-structure-working)
 
@@ -102,6 +103,8 @@ file contains:
 | UI won’t reload | Corrupt SavedVariables | Delete addon file in WTF/Account/.../SavedVariables |
 
 ---
+## Still having problems?
+Give the [automated AddOnsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
 
 ## 📌 Example AddOn Folder Structure (Working)
 ```
@@ -125,6 +128,5 @@ file contains:
 │ ├──────── LootSense.xml
 │ └──────── LootSense.toc```
 
-## Still having problems?
-Give the [automated AddOnsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
+
 
