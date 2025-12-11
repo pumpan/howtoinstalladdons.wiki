@@ -60,10 +60,14 @@ If the `AddOns` folder does not exist, create it manually:
 Only addons built for **Vanilla (patch 1.12)** will work.
 
 You can find them on:
+- My own 
+https://github.com/pumpan
 - Legacy addon archives
-- Old CurseForge mirrors
+https://legacy-wow.com/vanilla-addons/
+- TurtleWow
+https://turtle-wow.fandom.com/wiki/Addons#Full_Addons_List
 - GitHub repositories for Vanilla UI mods
-- Private server forums (Light's Hope, Kronos, TurtleWoW, etc.)
+
 
 Addons usually come as `.zip` files.
 
@@ -172,6 +176,9 @@ World of Warcraft/
 
 
 ---
+
+## Still having problems?
+Give the [automated AddonsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
 
 ## ✔️ Done!
 
