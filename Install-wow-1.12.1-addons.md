@@ -1,4 +1,19 @@
 Welcome to the howtoinstalladdons wiki!
+# Table of Contents — How to Install AddOns in WoW 1.12.1 (Vanilla)
+
+- [📁 1. Locate Your WoW Installation Folder](#-1-locate-your-wow-installation-folder)
+- [📂 2. Open the AddOns Folder](#-2-open-the-addons-folder)
+- [📦 3. Download AddOns for WoW 1.12.1](#-3-download-addons-for-wow-1121)
+- [📤 4. Extract the AddOn Correctly](#-4-extract-the-addon-correctly)
+  - [✔️ Correct Structure](#-correct-structure)
+  - [❌ Incorrect Structure](#-incorrect-structure)
+- [▶️ 5. Launch the Game](#️-5-launch-the-game)
+- [⚙️ 6. Enable “Load out of date AddOns”](#-6-enable-load-out-of-date-addons)
+- [🔄 7. Enter the Game](#-7-enter-the-game)
+- [🧪 Troubleshooting Checklist](#-troubleshooting-checklist)
+- [📌 Example AddOn Folder Structure (Working)](#-example-addon-folder-structure-working)
+- [✔️ Done!](#️-done)
+
 
 # How to Install AddOns in World of Warcraft 1.12.1 (Vanilla)
 
