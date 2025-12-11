@@ -11,6 +11,7 @@ Welcome to the howtoinstalladdons wiki!
 - [⚙️ 6. Enable “Load out of date AddOns”](#-6-enable-load-out-of-date-addons)
 - [🔄 7. Enter the Game](#-7-enter-the-game)
 - [🧪 Troubleshooting Checklist](#-troubleshooting-checklist)
+- [Still having problems?](#Still-having-problems?)
 - [📌 Example AddOn Folder Structure (Working)](#-example-addon-folder-structure-working)
 - [✔️ Done!](#️-done)
 
@@ -151,6 +152,8 @@ Interface: 11200
 | UI won’t reload | Corrupt SavedVariables | Delete addon file in WTF/Account/.../SavedVariables |
 
 ---
+## Still having problems?
+Give the [automated AddOnsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
 
 ## 📌 Example AddOn Folder Structure (Working)
 ```
@@ -177,8 +180,7 @@ World of Warcraft/
 
 ---
 
-## Still having problems?
-Give the [automated AddonsFixer](https://github.com/alchem1ster/AddOnsFixer/releases/tag/0.2.1) a try.
+
 
 ## ✔️ Done!
 
