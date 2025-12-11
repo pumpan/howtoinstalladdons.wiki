@@ -11,7 +11,7 @@ Welcome to the howtoinstalladdons wiki!
 - [⚙️ 6. Enable “Load out of date AddOns”](#-6-enable-load-out-of-date-addons)
 - [🔄 7. Enter the Game](#-7-enter-the-game)
 - [🧪 Troubleshooting Checklist](#-troubleshooting-checklist)
-- [Still having problems?](#Still-having-problems?)
+- [Still having problems?](#still-having-problems)
 - [📌 Example AddOn Folder Structure (Working)](#-example-addon-folder-structure-working)
 - [✔️ Done!](#️-done)
 
