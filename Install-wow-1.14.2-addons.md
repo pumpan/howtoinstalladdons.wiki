@@ -3,8 +3,8 @@
 - [Download AddOns](Install-wow-1.14.2-addons#3-download-addons-for-wow-1142)
 - [Extract the AddOn Correctly](Install-wow-1.14.2-addons#4-extract-the-addon-correctly)
 - [Launch the Game](Install-wow-1.14.2-addons#5-launch-the-game)
-- [Enable Load Out of Date AddOns](Install-wow-1.14.2-addons#6-enable-load-out-of-date-addons)
-- [Troubleshooting](Install-wow-1.14.2-addons#troubleshooting-checklist)
+- [Example AddOn Folder Structure](Install-wow-1.14.2-addons#-example-addon-folder-structure-working)
+- [Troubleshooting](Install-wow-1.14.2-addons#-troubleshooting-checklist)
 
 
 ## 1. Locate Your WoW Installation Folder
